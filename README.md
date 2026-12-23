@@ -1,4 +1,4 @@
-Hello world 👋🏾🌍, I am Ninte Dangana.
+Hello world 👋🏾🌍, I am Joshua Usheninte Dangana.
 
 I build fullstack software applications, advise on strategy and leads technology products.
 
