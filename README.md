@@ -1,4 +1,4 @@
-Hello world 👋🏾🌍, I am Joshua Usheninte Dangana.
+Hello world 👋🏾🌍.
 
 I build fullstack software applications, advise on strategy and leads technology products.
 
