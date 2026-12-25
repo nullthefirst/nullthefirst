@@ -1,4 +1,4 @@
-Hello world 👋🏾🌍.
+Hello world 👋🏾🌍 I am "Ola Usheninte", the Bright Eagle.
 
 Ola builds fullstack software applications, advises on strategy and leads technology products.
 
