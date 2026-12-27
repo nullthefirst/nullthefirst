@@ -1,5 +1,7 @@
-Hello world 👋🏾🌍 I am "Ola Usheninte", the Bright Eagle. Ola builds fullstack software applications, advises on strategy and leads technology products.
+Hello world 👋🏾🌍 I am "Joshua Usheninte Dangana", most people call me Ninte.
 
-Ola was previously a Web Development Consultant at [Nullnow Computing](https://github.com/nullnow-computing). Ola is now simply an entrepreneur offering technology strategy services and creating digital content on the internet.
+Ninte builds fullstack software applications, advises on strategy and leads technology products.
 
-He sometimes goes by Joshua (Dangana is his father's name). Ola writes philosophical essays at [https://ola.nullcom.site](https://ola.nullcom.site) - sometimes short, sometimes long - as the spirit leads.
+Ninte was previously a Web Development Consultant at [Nullnow Computing](https://github.com/nullnow-computing). Ninte is now simply an entrepreneur offering technology strategy services and creating digital content on the internet.
+
+Ninte writes philosophical essays at [https://blog.nullcom.site](https://blog.nullcom.site) - sometimes short, sometimes long - as the spirit leads.
