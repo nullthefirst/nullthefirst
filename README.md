@@ -1,4 +1,4 @@
-Hello world 👋🏾🌍 I am Olawale Usheninte "the Bright Eagle", most people call me Ninte.
+Hello world 👋🏾🌍 I am "Joshua Usheninte Dangana", most people call me Ninte.
 
 Ninte builds fullstack software applications, advises on strategy and leads technology products.
 
