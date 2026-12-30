@@ -1,4 +1,4 @@
-Hello world 👋🏾🌍 I am "Joshua Usheninte Dangana", my friends call me Ninte.
+Hello world 👋🏾🌍, I am Ninte Dangana.
 
 Ninte builds fullstack software applications, advises on strategy and leads technology products.
 
