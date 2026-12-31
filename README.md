@@ -1,4 +1,4 @@
-Hello world 👋🏾🌍, I am Joshua Usheninte Dangana, at work I go by Ninte.
+Hello world 👋🏾🌍, I am Joshua Usheninte Dangana - at work I go by Ninte.
 
 Ninte builds fullstack software applications, advises on strategy and leads technology products.
 
